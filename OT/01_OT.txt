@@ -1,0 +1,310 @@
+// =============================================
+// DSA – 30 CORE CONCEPT / THEORY QUESTIONS
+// (Conceptual, not coding)
+// =============================================
+
+1) What is a data structure and why do we use them in real systems?
+2) Difference between linear and non-linear data structures with examples.
+3) Array vs Linked List: memory layout, access time, and use cases.
+4) Stack vs Queue vs Deque: operations, time complexity, and applications.
+5) Singly vs Doubly vs Circular linked lists: trade-offs and when to use each.
+6) What is a hash table? Explain hash functions, collisions, and load factor.
+7) Collision resolution techniques: chaining vs open addressing (linear/quadratic/double hashing).
+8) Trees vs Graphs: structural differences and typical use cases.
+9) Binary Tree vs Binary Search Tree (BST): properties and search/insertion complexity.
+10) Balanced BST (AVL/Red-Black) vs unbalanced BST: why balancing matters.
+11) Heap (min-heap/max-heap): structure, heap property, and typical operations.
+12) Priority Queue vs normal Queue: what changes internally and in usage?
+13) Graph representations: adjacency matrix vs adjacency list (space/time trade-offs).
+14) Directed vs Undirected graphs; weighted vs unweighted graphs.
+15) BFS vs DFS: traversal order, complexity, and when to use which.
+16) Shortest path problem: difference between BFS, Dijkstra, Bellman–Ford, Floyd–Warshall.
+17) Minimum Spanning Tree (MST): concept and role of Prim’s and Kruskal’s algorithms.
+18) Big-O, Big-Ω, Big-Θ: meaning and how they are used in complexity analysis.
+19) Amortized time complexity: what it is and examples (dynamic array, hashing, union-find).
+20) Recursion: call stack, base case, recursion tree, and common pitfalls.
+21) Dynamic Programming: optimal substructure and overlapping subproblems (with simple example).
+22) Greedy vs Dynamic Programming: how to know which paradigm fits a problem.
+23) Divide & Conquer vs Dynamic Programming: similarities and differences.
+24) Trie (prefix tree): when it’s better than hash maps or arrays.
+25) Union-Find / Disjoint Set Union (DSU): structure, union by rank, path compression.
+26) Sliding window technique: fixed vs variable window and typical use cases.
+27) Two-pointer technique: when it works and common patterns (sorted arrays, linked lists).
+28) Monotonic stack/queue: what they are and where they are used (NGE, sliding window).
+29) Time vs space trade-off: when to use extra memory to optimize time (hashing, prefix sums).
+30) How to choose the right data structure & algorithm given problem constraints (n, memory, time limits).
+
+// =============================================
+// DAA – 20 CORE CONCEPT / THEORY QUESTIONS
+// (Design & Analysis of Algorithms)
+// =============================================
+
+1) What is an algorithm? Essential characteristics of a good algorithm.
+2) Time complexity vs space complexity: how and why we analyse both.
+3) Asymptotic notations (Big-O, Big-Ω, Big-Θ): geometric intuition and examples.
+4) Worst-case, average-case, best-case complexity: why worst-case is often used in interviews.
+5) Master Theorem: basic cases and how it helps in solving recurrence relations.
+6) Recurrence relations for common algorithms (merge sort, quicksort, binary search).
+7) Amortized analysis: aggregate method and potential method (high-level).
+8) Classification of problems by complexity: P, NP, NP-complete, NP-hard (intuition only).
+9) Polynomial-time vs exponential-time algorithms: why exponential is usually intractable.
+10) Approximation algorithms: when exact solutions are too expensive.
+11) Randomized algorithms: examples (randomized quicksort, randomized primality test).
+12) Divide & Conquer paradigm: core idea and typical problems.
+13) Greedy paradigm: correctness via “greedy-choice” and “optimal substructure” properties.
+14) Dynamic Programming: stages (states, transitions, base cases, answer) and complexity impact.
+15) Backtracking vs Branch & Bound: difference in pruning and optimality guarantees.
+16) Graph algorithms as design patterns: shortest paths, spanning trees, flows.
+17) Time–space trade-offs: precomputation, memoization, and lookup tables.
+18) Stability and in-place nature of sorting algorithms: why they matter in design.
+19) Algorithm verification vs testing: proofs of correctness vs empirical testing.
+20) How to systematically design an algorithm for a new problem: from brute force → optimize → prove.
+
+
+// ===================================================
+// 100 CODING QUESTIONS (LANGUAGE-AGNOSTIC)
+// Use in any language (C++/Java/Python/JS/etc.)
+// ===================================================
+
+// ---------- ARRAYS & SLIDING WINDOW (1–20) ----------
+1) Reverse an array in-place (no extra array).
+2) Find maximum and minimum elements in an unsorted array in O(n).
+3) Find the second largest distinct element in an array.
+4) Move all zeros to the end of the array while maintaining the order of non-zero elements.
+5) Rotate an array to the right by k positions (in-place, O(1) extra space).
+6) Find the element that appears more than n/2 times (majority element).
+7) Given an array, find a contiguous subarray with maximum sum (Kadane’s algorithm).
+8) Find all pairs in an array whose sum equals a given target.
+9) Find the length of the longest subarray with sum = k (can be positive/negative numbers).
+10) Find the length of the longest subarray with sum 0.
+11) Given an array of 0s and 1s, find the longest subarray with equal number of 0s and 1s.
+12) Given an array, find the length of the longest consecutive elements sequence (not necessarily contiguous).
+13) Merge two sorted arrays into one sorted array (without using built-in sort).
+14) Given an array of intervals, merge all overlapping intervals.
+15) Given an array and a window size k, find the maximum for each sliding window.
+16) Find the minimum length of a contiguous subarray whose sum ≥ S (sliding window).
+17) Sort an array of 0s, 1s and 2s in a single pass (Dutch National Flag).
+18) Given two sorted arrays, find the median of the combined sorted data (O(log(min(n,m)))).
+19) Find the number of subarrays whose sum is divisible by k.
+20) Given an array and integer k, determine if the array can be partitioned into pairs whose sum is divisible by k.
+
+
+// ---------- STRINGS & PATTERNS (21–35) ----------
+21) Reverse a string in-place (char array) without using extra large buffers.
+22) Check if a given string is a palindrome, ignoring non-alphanumeric characters and case.
+23) Find the length of the longest substring without repeating characters.
+24) Given a string, find the length of the longest substring with at most k distinct characters.
+25) Find the minimum window substring in s which contains all the characters of t.
+26) Check whether two strings are anagrams of each other (ignore case, spaces).
+27) Group a list of strings into groups of anagrams.
+28) Implement basic string compression: e.g., "aaabbc" → "a3b2c1" (return shorter of original/compressed).
+29) Implement `strStr` / `indexOf` without using built-in functions (naive pattern search).
+30) Given a string, generate all valid combinations of n pairs of parentheses.
+31) Convert a string to integer (implement `atoi`) handling sign and overflow.
+32) Check if a string can be made into a palindrome by removing at most one character.
+33) Implement word break: given a string and a dictionary, return if it can be segmented into dictionary words.
+34) Find the longest palindromic substring in a given string.
+35) Find the length of the longest common subsequence of two strings.
+
+
+// ---------- LINKED LISTS (36–45) ----------
+36) Reverse a singly linked list (iterative).
+37) Reverse a singly linked list (recursive).
+38) Detect if a linked list has a cycle; if yes, find the start node of the cycle.
+39) Find the middle node of a linked list (slow/fast pointers).
+40) Find the nth node from the end of a linked list in one pass.
+41) Merge two sorted linked lists into one sorted list.
+42) Add two numbers represented by linked lists (digits stored in reverse order).
+43) Check if a linked list is a palindrome (O(1) extra space).
+44) Remove all duplicates from a sorted linked list.
+45) Rotate a linked list to the right by k positions.
+
+
+// ---------- STACKS, QUEUES & HEAPS (46–60) ----------
+46) Implement a stack using an array (push, pop, top, isEmpty).
+47) Implement a queue using two stacks.
+48) Implement a stack that supports `getMin()` in O(1) time.
+49) Given an array, find the next greater element for each position.
+50) Evaluate a postfix expression using a stack.
+51) Convert an infix expression to postfix notation.
+52) Given daily stock prices, compute the stock span for each day using a stack.
+53) Given an array representing histogram bar heights, find the area of the largest rectangle.
+54) Implement a circular queue with fixed capacity.
+55) Design a LRU cache with `get` and `put` in O(1) using appropriate data structures.
+56) Implement a min-heap (insert, extract-min, decrease-key).
+57) Find the k largest elements in an array using a heap.
+58) Merge k sorted linked lists/arrays using a min-heap.
+59) Maintain a running median of a stream of integers.
+60) Connect n ropes with minimal total cost (sum of pairwise joins using min-heap).
+
+
+// ---------- TREES & BST (61–75) ----------
+61) Implement basic binary tree traversals: inorder, preorder, postorder (recursive & iterative).
+62) Perform level-order (BFS) traversal of a binary tree (line by line).
+63) Compute the height / maximum depth of a binary tree.
+64) Check if a binary tree is height-balanced.
+65) Given the inorder and preorder traversals, construct the binary tree.
+66) Check if two binary trees are identical.
+67) Find the lowest common ancestor (LCA) of two nodes in a binary tree.
+68) Given a binary tree, return all root-to-leaf paths.
+69) Find the diameter (longest path) of a binary tree.
+70) Check if a binary tree is a valid Binary Search Tree (BST).
+71) Find the kth smallest element in a BST.
+72) Convert a sorted array into a height-balanced BST.
+73) Serialize and deserialize a binary tree.
+74) Flatten a binary tree to a linked list in-place (preorder).
+75) Print the vertical order traversal of a binary tree.
+
+
+// ---------- GRAPHS (76–85) ----------
+76) Represent a graph using adjacency list and adjacency matrix.
+77) Perform BFS traversal of a graph from a given source node.
+78) Perform DFS traversal of a graph (recursive & iterative).
+79) Detect a cycle in an undirected graph.
+80) Detect a cycle in a directed graph.
+81) Check if a graph is bipartite using BFS/DFS.
+82) Find the number of connected components in an undirected graph.
+83) Find the shortest path in an unweighted graph using BFS.
+84) Implement Dijkstra’s algorithm for shortest path in a weighted graph with non-negative weights.
+85) Given a grid with 0/1 or fresh/rotten oranges, model it as a graph and compute time to spread (multi-source BFS).
+
+
+// ---------- DYNAMIC PROGRAMMING & GREEDY (86–95) ----------
+86) Compute nth Fibonacci number with DP (top-down and bottom-up).
+87) 0/1 Knapsack: given weights and values, find the max value with capacity W.
+88) Coin change – minimum coins to make a given amount.
+89) Coin change – count the number of ways to make a given amount.
+90) Longest Increasing Subsequence (LIS) in O(n²) and O(n log n).
+91) Longest Common Subsequence (LCS) of two strings (return length).
+92) Edit distance between two strings (insert/delete/replace).
+93) Maximum sum path in a triangle (classic DP on triangle).
+94) Minimum number of jumps to reach end of array (greedy + DP comparison).
+95) Activity selection: given intervals with start/end times, find max non-overlapping set (greedy).
+
+
+// ---------- MIXED / CLASSIC INTERVIEW PROBLEMS (96–100) ----------
+96) Trapping rain water: given heights, compute total trapped water.
+97) Search an element in a rotated sorted array in O(log n).
+98) Given a matrix, print elements in spiral order.
+99) Rotate an N×N matrix by 90 degrees in-place.
+100) Implement an LRU-like in-memory cache + simple API (get/set/evict) combining multiple concepts (hashing + linked list/queue).
+
+
+
+// =============================================
+// SOLID PRINCIPLES – CORE THEORY / INTERVIEW QUESTIONS
+// =============================================
+
+1) What does SOLID stand for? Briefly name each principle.
+2) Why are SOLID principles important in large, long-lived codebases?
+3) Single Responsibility Principle (SRP): define and give 2–3 real examples.
+4) How do you detect a violation of SRP in an existing class/module?
+5) Open/Closed Principle (OCP): define and show how to extend without modifying.
+6) Explain a real scenario where adding `if/else` everywhere breaks OCP.
+7) Liskov Substitution Principle (LSP): define and give a violation example.
+8) How can inheritance or overriding methods break LSP in practice?
+9) Interface Segregation Principle (ISP): what it is and why “fat interfaces” are bad.
+10) How to refactor a large interface into smaller, more focused ones (ISP in action).
+11) Dependency Inversion Principle (DIP): high-level vs low-level modules.
+12) How does using interfaces/abstractions plus DI containers help with DIP?
+13) Explain how SOLID improves testability and reduces coupling.
+14) How can SOLID be applied in a typical layered architecture (Controller/Service/Repository)?
+15) Trade-offs: when following SOLID strictly may overcomplicate a small system.
+16) Show how SRP + OCP apply together in a “Payment” or “Notification” module.
+17) How do SOLID principles influence microservices design vs monolith design?
+18) Practical signs that SOLID is not followed: code smells and anti-patterns.
+19) How does DIP relate to IoC (Inversion of Control) and dependency injection frameworks?
+20) Give a before/after example where refactoring to SOLID made the design cleaner.
+
+
+// =============================================
+// SOFTWARE ARCHITECTURE & SYSTEM DESIGN – CORE THEORY QUESTIONS
+// (High-level, language-agnostic)
+// =============================================
+
+// ---------- Fundamentals ----------
+1) What is software architecture? How is it different from low-level design?
+2) Monolith vs microservices: key differences, pros/cons, when to choose each.
+3) Layered architecture (Presentation, Business, Data): explain responsibilities of each layer.
+4) Hexagonal / Ports & Adapters architecture: core idea and benefits.
+5) Clean Architecture / Onion Architecture: explain boundaries and dependency rules.
+6) What are architectural “concerns” like scalability, availability, reliability, maintainability?
+7) Vertical scaling vs horizontal scaling: differences and examples.
+8) CAP theorem: what are Consistency, Availability, Partition Tolerance? Give simple examples.
+9) Strong consistency vs eventual consistency: when is each acceptable?
+10) Caching strategies: read-through, write-through, write-back, cache-aside.
+
+
+// ---------- System Design Basics ----------
+11) How do you approach a system design problem step-by-step in an interview?
+12) What is a load balancer? L4 vs L7 load balancing (TCP vs HTTP).
+13) Stateless vs stateful services: impacts on scaling and deployment.
+14) Database sharding vs replication: differences, pros/cons, and use-cases.
+15) When would you choose SQL vs NoSQL for a real system?
+16) What is CQRS (Command Query Responsibility Segregation) and when to use it?
+17) What is event-driven architecture and how does it differ from request/response?
+18) Message queue vs stream (e.g., RabbitMQ vs Kafka): when to use each.
+19) What is idempotency and why is it important in distributed systems?
+20) Circuit breaker pattern: what problem does it solve in microservices?
+
+
+// ---------- Reliability, Observability, Security ----------
+21) What is fault tolerance and how do you achieve it at system level?
+22) What is graceful degradation? Give an example in a high-traffic system.
+23) Logging vs metrics vs tracing: what does each give you?
+24) How would you design for observability in a microservices environment?
+25) What are SLOs, SLIs, and SLAs? Why do they matter in production systems?
+26) How do you handle rate limiting and throttling for public APIs?
+27) What is zero-downtime deployment and how can you achieve it (blue-green, canary)?
+28) What is the role of API gateway in a microservices architecture?
+29) How do you approach security in architecture: auth, authz, secrets, encryption?
+30) How would you design a simple, scalable, fault-tolerant “URL Shortener” or “Chat System”?
+
+
+// =============================================
+// DESIGN PATTERNS – CORE THEORY / INTERVIEW QUESTIONS
+// (Gang of Four + common modern patterns)
+// =============================================
+
+// ---------- General ----------
+1) What is a design pattern? Why are patterns useful in large projects?
+2) Difference between creational, structural, and behavioral patterns (with 1–2 examples each).
+3) Explain the difference between a pattern and a framework or library.
+4) What is overuse of patterns (“patternitis”) and how to avoid it?
+
+// ---------- Creational Patterns ----------
+5) Singleton pattern: intent, correct implementation issues (thread safety, testability).
+6) Factory Method vs Abstract Factory: difference and when to use which.
+7) Builder pattern: where it fits better than telescoping constructors.
+8) Prototype pattern: cloning objects and when it’s useful.
+9) Dependency Injection as a pattern: how it relates to DIP in SOLID.
+
+// ---------- Structural Patterns ----------
+10) Adapter pattern: wrapping one interface with another.
+11) Facade pattern: providing a simplified interface to a complex subsystem.
+12) Decorator vs Inheritance: how decorator adds behavior dynamically.
+13) Proxy pattern: remote, virtual, logging proxies — usage examples.
+14) Composite pattern: representing part-whole hierarchies (e.g., folder-file tree).
+15) Flyweight: memory optimization by sharing intrinsic state.
+
+
+// ---------- Behavioral Patterns ----------
+16) Strategy pattern: switching algorithms at runtime; how it improves extensibility.
+17) Observer pattern: pub-sub mechanism; UI events, message bus, etc.
+18) Command pattern: encapsulating a request as an object (undo/redo, queues).
+19) Template Method pattern: skeleton of an algorithm in a base class.
+20) State pattern vs Strategy pattern: differences and where each is used.
+21) Iterator pattern: providing a uniform way to traverse collections.
+22) Chain of Responsibility: passing a request through a chain of handlers.
+23) Mediator pattern: central object controlling complex communication between objects.
+24) Memento pattern: capturing and restoring object state (undo support).
+25) Visitor pattern: adding operations to a structure without modifying its classes.
+
+
+// ---------- Modern / Architectural Patterns ----------
+26) Repository pattern: abstracting data access from domain logic.
+27) Unit of Work pattern: batching database operations as a single transaction boundary.
+28) MVC vs MVVM vs MVP: differences and when to use each in UI/front-end.
+29) Event Sourcing pattern: storing events instead of current state; pros/cons.
+30) Saga pattern: managing distributed transactions across microservices.
+

@@ -1,0 +1,538 @@
+# ===================================================
+# PYTHON DATA TYPES & CORE EXAMPLES (WITH OUTPUT)
+# ===================================================
+
+# ---------------------------------------------------
+# BASIC SCALARS (1–4)
+# ---------------------------------------------------
+
+# 1) Integer
+x_int = 42                           # -> 42
+
+# 2) Float
+y_float = 3.14                       # -> 3.14
+
+# 3) Boolean
+is_ok = True                         # -> True
+
+# 4) None
+nothing = None                       # -> None
+
+
+# ---------------------------------------------------
+# STRING (5–17)
+# ---------------------------------------------------
+
+# 5) Basic string
+s = "Hello World"                    # -> 'Hello World'
+
+# 6) Lowercase
+s_lower = s.lower()                  # -> 'hello world'
+
+# 7) Uppercase
+s_upper = s.upper()                  # -> 'HELLO WORLD'
+
+# 8) Title case
+s_title = s.title()                  # -> 'Hello World'
+
+# 9) Strip leading/trailing spaces
+s_strip = "  hi  ".strip()           # -> 'hi'
+
+# 10) Split by comma
+parts = "ate,eat,tea".split(",")     # -> ['ate', 'eat', 'tea']
+
+# 11) Join with dash
+joined = "-".join(parts)             # -> 'ate-eat-tea'
+
+# 12) Anagram key (sorted lowercase letters)
+word = "Eat"
+key = "".join(sorted(word.lower()))  # -> 'aet'
+
+# 13) Case-insensitive comparison
+cmp_equal = "apple".lower() == "Apple".lower()   # -> True
+
+# 14) Startswith
+sw = "Hello World".startswith("Hello")           # -> True
+
+# 15) Endswith
+ew = "Hello World".endswith("World")             # -> True
+
+# 16) Find substring (index or -1)
+pos_world = "Hello World".find("World")          # -> 6
+
+# 17) Count occurrences of char
+count_l = "Hello World".count("l")               # -> 3
+
+
+# ---------------------------------------------------
+# LIST (18–37)
+# ---------------------------------------------------
+
+# 18) Basic list
+nums = [1, 2, 3, 4, 5]               # -> [1, 2, 3, 4, 5]
+
+# 19) Append element
+nums.append(6)                       # nums -> [1,2,3,4,5,6]
+
+# 20) Pop last element
+last = nums.pop()                    # last -> 6, nums -> [1,2,3,4,5]
+
+# 21) Insert at index
+nums.insert(1, 99)                   # nums -> [1,99,2,3,4,5]
+
+# 22) Slice [start:end)
+slice_nums = nums[1:4]               # -> [99, 2, 3]
+
+# 23) Reversed copy
+reversed_nums = nums[::-1]           # -> [5,4,3,2,99,1]
+
+# 24) List comprehension
+doubled = [n * 2 for n in nums]      # -> [2,198,4,6,8,10] (based on nums)
+
+# 25) Extend with another list
+arr = [1, 2, 3]
+arr.extend([4, 5])                   # arr -> [1,2,3,4,5]
+
+# 26) Remove first occurrence of value
+arr.remove(2)                        # arr -> [1,3,4,5]
+
+# 27) Index of value
+idx_3 = arr.index(3)                 # -> 1
+
+# 28) Count of value
+count_4 = arr.count(4)               # -> 1
+
+# 29) In-place sort ascending
+arr.sort()                           # arr -> [1,3,4,5]
+
+# 30) In-place sort descending
+arr.sort(reverse=True)               # arr -> [5,4,3,1]
+
+# 31) Sorted copy (ascending)
+sorted_copy = sorted(arr)            # -> [1,3,4,5], arr unchanged
+
+# 32) In-place reverse
+arr.reverse()                        # arr -> [1,3,4,5]
+
+# 33) Reversed copy via slicing
+rev_copy = arr[::-1]                 # -> [5,4,3,1]
+
+# 34) Shallow copy
+shallow_copy = arr.copy()            # -> [1,3,4,5]
+
+# 35) Unique values using set
+unique_nums = list(set([1,1,2,3,3])) # -> [1,2,3] (order not guaranteed)
+
+# 36) List of even numbers via comprehension
+evens = [n for n in range(10) if n % 2 == 0]      # -> [0,2,4,6,8]
+
+# 37) Nested list flatten (simple 2D)
+nested = [[1,2], [3,4]]
+flat = [x for row in nested for x in row]         # -> [1,2,3,4]
+
+
+# ---------------------------------------------------
+# TUPLE (38–42)
+# ---------------------------------------------------
+
+# 38) Basic tuple
+t = (1, 2, 2, 3)                     # -> (1, 2, 2, 3)
+
+# 39) Index access
+first = t[0]                         # -> 1
+
+# 40) Count occurrences
+t_count_2 = t.count(2)               # -> 2
+
+# 41) Index of value
+t_index_3 = t.index(3)               # -> 3
+
+# 42) Length
+t_len = len(t)                       # -> 4
+
+
+# ---------------------------------------------------
+# SET (43–54)
+# ---------------------------------------------------
+
+# 43) Basic set (duplicates removed)
+st = {1, 2, 2, 3}                    # -> {1, 2, 3}
+
+# 44) Add element
+st.add(4)                            # st -> {1,2,3,4}
+
+# 45) Another set
+st2 = {3, 4, 5}                      # -> {3,4,5}
+
+# 46) Union
+st_union = st | st2                  # -> {1,2,3,4,5}
+
+# 47) Intersection
+st_inter = st & st2                  # -> {3,4}
+
+# 48) Difference
+st_diff = st - st2                   # -> {1,2}
+
+# 49) Symmetric difference
+st_sym = st ^ st2                    # -> {1,2,5}
+
+# 50) Remove with error if missing
+s1 = {1, 2, 3}
+s1.remove(1)                         # s1 -> {2,3}
+
+# 51) Discard (no error if missing)
+s1.discard(4)                        # s1 still -> {2,3}
+
+# 52) Pop arbitrary element
+popped = s1.pop()                    # popped -> 2 or 3
+
+# 53) Clear set
+s1.clear()                           # -> set()
+
+# 54) Membership check
+in_set = 3 in st                     # -> True or False depending on st
+
+
+# ---------------------------------------------------
+# DICT (55–72)
+# ---------------------------------------------------
+
+# 55) Basic dict
+user = {"id": 1, "name": "Buddy"}    # -> {'id':1, 'name':'Buddy'}
+
+# 56) Add new key
+user["age"] = 30                     # user -> {'id':1,'name':'Buddy','age':30}
+
+# 57) Get value with default
+name_val = user.get("name")          # -> 'Buddy'
+nick = user.get("nick", "Unknown")   # -> 'Unknown'
+
+# 58) Keys view
+k_view = user.keys()                 # -> dict_keys([...])
+
+# 59) Values view
+v_view = user.values()               # -> dict_values([...])
+
+# 60) Items view
+it_view = user.items()               # -> dict_items([...])
+
+# 61) Loop over items
+for k, v in user.items():
+    pass                             # (k,v) pairs
+
+# 62) Update existing key
+user.update({"id": 100})             # user['id'] -> 100
+
+# 63) Pop key with default if missing
+removed_age = user.pop("age", None)  # -> 30 (or None if not present)
+
+# 64) Pop last inserted item
+last_pair = user.popitem()           # -> ('name', 'Buddy') or last inserted
+
+# 65) Dict comprehension
+square_map = {x: x*x for x in range(5)}  # -> {0:0,1:1,2:4,3:9,4:16}
+
+# 66) Clear dict
+square_map.clear()                   # -> {}
+
+# 67) Nested dict
+nested_dict = {"a": {"b": {"c": 1}}} # -> {'a':{'b':{'c':1}}}
+
+# 68) Access nested value
+val_c = nested_dict["a"]["b"]["c"]   # -> 1
+
+# 69) Check key existence
+has_id = "id" in user                # -> True/False
+
+# 70) Invert simple dict
+simple = {"a": 1, "b": 2}
+inverted = {v: k for k, v in simple.items()}  # -> {1:'a', 2:'b'}
+
+
+# ---------------------------------------------------
+# BOOL / COMPARISON (71–78)
+# ---------------------------------------------------
+
+# 71) Numeric comparison
+c1 = 5 > 3                           # -> True
+c2 = 5 == 5                          # -> True
+c3 = 5 != 3                          # -> True
+
+# 72) String comparison (lexicographic)
+c4 = "a" < "b"                       # -> True
+
+# 73) Logical AND/OR/NOT
+b_and = True and False               # -> False
+b_or = True or False                 # -> True
+b_not = not True                     # -> False
+
+# 74) Membership
+in_list = 10 in [1, 2, 10]           # -> True
+in_str = "h" in "hello"              # -> True
+
+# 75) All / any
+all_pos = all(n > 0 for n in [1, 2, 3])       # -> True
+any_neg = any(n < 0 for n in [1, -1, 2])      # -> True
+
+# 76) Identity (is)
+same_obj = (x_int is x_int)         # -> True
+diff_obj = ([] is [])               # -> False
+
+# 77) Chained comparison
+between = 1 < 5 < 10                # -> True
+
+# 78) Ternary expression
+status = "OK" if is_ok else "BAD"   # -> 'OK'
+
+
+# ---------------------------------------------------
+# BYTES (79–84)
+# ---------------------------------------------------
+
+# 79) Bytes literal
+b = b"hello"                         # -> b'hello'
+
+# 80) Encode string to bytes
+encoded = "hello".encode("utf-8")    # -> b'hello'
+
+# 81) Decode bytes to str
+decoded = encoded.decode("utf-8")    # -> 'hello'
+
+# 82) Length of bytes
+byte_len = len(b)                    # -> 5
+
+# 83) Hex representation
+b_hex = b.hex()                      # -> '68656c6c6f'
+
+# 84) Bytes from hex
+b_from_hex = bytes.fromhex("68656c6c6f")  # -> b'hello'
+
+
+# ---------------------------------------------------
+# NUMBERS / MATH (85–99)
+# ---------------------------------------------------
+
+import math
+
+# 85) int()
+n_int = int("42")                    # -> 42
+
+# 86) float()
+n_float = float("3.5")               # -> 3.5
+
+# 87) round(value, ndigits)
+r = round(3.14159, 2)                # -> 3.14
+
+# 88) abs()
+a_val = abs(-7)                      # -> 7
+
+# 89) pow()
+p = pow(2, 5)                        # -> 32
+
+# 90) sum()
+total = sum([1, 2, 3])               # -> 6
+
+# 91) max()
+mx = max(1, 5, 2)                    # -> 5
+
+# 92) min()
+mn = min(1, 5, 2)                    # -> 1
+
+# 93) sqrt
+root = math.sqrt(16)                 # -> 4.0
+
+# 94) floor
+fl = math.floor(3.9)                 # -> 3
+
+# 95) ceil
+cl = math.ceil(3.1)                  # -> 4
+
+# 96) trunc
+tr = math.trunc(3.9)                 # -> 3
+
+# 97) pi constant
+pi_val = math.pi                     # -> 3.141592653589793
+
+# 98) random in [0,1) using random module
+import random
+rand_val = random.random()           # -> e.g. 0.3745...
+
+# 99) randint
+rand_int = random.randint(1, 6)      # -> integer from 1 to 6 inclusive
+
+
+# ---------------------------------------------------
+# JSON (100–104)
+# ---------------------------------------------------
+
+import json
+
+# 100) dict to JSON string
+obj = {"a": 1, "b": 2}
+json_str = json.dumps(obj)           # -> '{"a": 1, "b": 2}' (order may vary)
+
+# 101) JSON string to dict
+back = json.loads(json_str)          # -> {'a':1, 'b':2}
+
+# 102) Pretty JSON
+json_pretty = json.dumps(obj, indent=2)
+# -> '{\n  "a": 1,\n  "b": 2\n}'
+
+# 103) Sort keys
+json_sorted = json.dumps(obj, sort_keys=True)
+# -> '{"a": 1, "b": 2}'
+
+# 104) Parse JSON literal
+parsed = json.loads('{"x": 10, "y": 20}')   # -> {'x':10,'y':20}
+
+
+# ---------------------------------------------------
+# DATETIME (105–113)
+# ---------------------------------------------------
+
+from datetime import datetime, timedelta
+
+# 105) Current datetime
+now = datetime.now()                 # -> e.g. datetime(2025,11,14,17,30,...)
+
+# 106) ISO format
+iso = now.isoformat()                # -> '2025-11-14T17:30:00.123456'
+
+# 107) Year, month, day
+year = now.year                      # -> e.g. 2025
+month = now.month                    # -> 11
+day = now.day                        # -> 14
+
+# 108) Parse ISO-like string
+parsed_dt = datetime.fromisoformat("2025-11-14T12:00:00")
+# -> datetime(2025,11,14,12,0,0)
+
+# 109) Add a day
+tomorrow = now + timedelta(days=1)   # -> now + 1 day
+
+# 110) Subtract a day
+yesterday = now - timedelta(days=1)  # -> now - 1 day
+
+# 111) Add 2 hours
+plus_2h = now + timedelta(hours=2)   # -> now + 2 hours
+
+# 112) Format datetime as string
+dt_str = now.strftime("%Y-%m-%d %H:%M:%S")
+# -> '2025-11-14 17:30:45'
+
+# 113) Parse from format
+parsed2 = datetime.strptime("2025-11-14 10:00:00", "%Y-%m-%d %H:%M:%S")
+# -> datetime(2025,11,14,10,0,0)
+
+
+# ---------------------------------------------------
+# FILE I/O (114–118)
+# ---------------------------------------------------
+
+# 114) Read text file
+# (Assumes data.txt exists in the same folder)
+# with open("data.txt", "r", encoding="utf-8") as f:
+#     content = f.read()              # -> full file as string
+
+# 115) Write text file (overwrite)
+# with open("out.txt", "w", encoding="utf-8") as f:
+#     f.write("Hello from Python\n")  # -> creates/overwrites out.txt
+
+# 116) Append to file
+# with open("out.txt", "a", encoding="utf-8") as f:
+#     f.write("More text...\n")       # -> appends to out.txt
+
+# 117) Read file line by line
+# with open("out.txt", "r", encoding="utf-8") as f:
+#     for line in f:
+#         print(line.strip())         # -> prints each line
+
+# 118) Binary read/write
+# with open("bin.bin", "wb") as f:
+#     f.write(b"\x00\x01")            # -> write raw bytes
+
+
+# ---------------------------------------------------
+# FUNCTIONS / LAMBDAS / CLOSURES / DECORATOR (119–130)
+# ---------------------------------------------------
+
+# 119) Simple function
+def add(a, b=0):
+    return a + b
+
+sum_val = add(2, 3)                  # -> 5
+
+# 120) Lambda expression
+square = lambda x: x * x
+square_9 = square(9)                 # -> 81
+
+# 121) Closure: make multiplier
+def make_multiplier(factor):
+    def mul(x):
+        return x * factor
+    return mul
+
+times10 = make_multiplier(10)
+res_50 = times10(5)                  # -> 50
+
+# 122) Higher-order function example
+def apply_twice(fn, x):
+    return fn(fn(x))
+
+res_twice = apply_twice(square, 2)   # -> square(square(2)) = 16
+
+# 123) Decorator example
+import functools
+
+def log_calls(fn):
+    @functools.wraps(fn)
+    def wrapper(*args, **kwargs):
+        print("Calling", fn.__name__)
+        result = fn(*args, **kwargs)
+        print("Result:", result)
+        return result
+    return wrapper
+
+# 124) Use decorator
+@log_calls
+def greet(name):
+    return f"Hello {name}"
+
+greet_result = greet("Buddy")        # -> prints logs and returns 'Hello Buddy'
+
+# 125) Inner function capturing variable
+def outer():
+    x = 10
+    def inner():
+        return x
+    return inner
+
+inner_fn = outer()
+inner_val = inner_fn()               # -> 10
+
+# 126) *args and **kwargs
+def show_all(*args, **kwargs):
+    return args, kwargs
+
+args_out, kwargs_out = show_all(1, 2, a=3, b=4)
+# -> args_out -> (1,2), kwargs_out -> {'a':3,'b':4}
+
+
+# ---------------------------------------------------
+# COMMON PYTHON PATTERNS (131–135)
+# ---------------------------------------------------
+
+# 131) List comprehension – squares
+squares = [x * x for x in range(5)]  # -> [0,1,4,9,16]
+
+# 132) Filter evens
+evens2 = [x for x in range(10) if x % 2 == 0]   # -> [0,2,4,6,8]
+
+# 133) Dict comprehension
+mapping = {c: ord(c) for c in "abc"} # -> {'a':97,'b':98,'c':99}
+
+# 134) Unique list items via set
+unique_list = list(set([1, 1, 2, 3, 3, 4]))     # -> [1,2,3,4] (order not guaranteed)
+
+# 135) Zip lists together
+zipped = list(zip([1, 2, 3], ["a", "b", "c"]))  # -> [(1,'a'),(2,'b'),(3,'c')]

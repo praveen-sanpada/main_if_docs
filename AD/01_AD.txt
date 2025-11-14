@@ -1,0 +1,74 @@
+// =============================================
+// 20 CORE AWS SERVICES – CI/CD, DOCKER, KUBERNETES FOCUSED
+// Copy-paste friendly
+// =============================================
+
+1) IAM               – Identities, roles, permissions, least-privilege for all CI/CD + infra.
+2) VPC               – Networking for EC2/EKS/ECS/Lambda, private subnets, endpoints.
+3) EC2               – General compute, build runners, self-hosted CI agents, jump/bastion hosts.
+4) ECR               – Private Docker registry for app images, build artifacts.
+5) ECS               – Container orchestration (with EC2/Fargate), blue/green, service autoscaling.
+6) EKS               – Managed Kubernetes control plane for K8s-based workloads.
+7) Fargate           – Serverless containers for ECS/EKS tasks (no server management).
+8) S3                – Artifact storage, static assets, Terraform state, logs, backups.
+9) CloudFormation    – Infrastructure as Code (templates, stacks, change sets).
+10) CDK              – IaC with real programming languages (TypeScript/Python etc.).
+11) CodeCommit       – Git repo service for app + IaC source.
+12) CodeBuild        – Managed build service (unit tests, Docker image builds).
+13) CodeDeploy       – App deploys (EC2/ECS/Lambda) with blue/green & canary strategies.
+14) CodePipeline     – Orchestration layer for CI/CD (source → build → test → deploy).
+15) Lambda           – Serverless functions for glue tasks, CI hooks, small services.
+16) API Gateway      – Managed API front-door for microservices / Lambda / containers.
+17) ALB (ELB v2)     – L7 load balancer for ECS/EKS/EC2, path-based routing, blue/green.
+18) CloudFront       – CDN for SPAs, APIs, and static assets from S3/ALB.
+19) CloudWatch       – Metrics, logs, dashboards, alarms for apps and CI/CD.
+20) Secrets Manager  – Secure storage for DB/API credentials used by pipelines & workloads.
+
+
+// =============================================
+// AWS SCENARIO-BASED QUESTIONS (Q1–Q25)
+// Copy-paste friendly (no answers, only prompts)
+// =============================================
+
+"Q1) Your team wants zero-downtime deployments for a containerized microservice on AWS. Describe a blue/green deployment strategy using ECS, ALB, and CodeDeploy.",
+"Q2) You need to run daily integration tests in a clean, ephemeral environment. How would you design this using CodePipeline, CodeBuild, CloudFormation/CDK, and ECR?",
+"Q3) A monolith app currently runs on EC2 with manual deployments over SSH. How would you migrate this to an automated CI/CD pipeline using CodeCommit, CodeBuild, and CodeDeploy?",
+"Q4) You must secure container images and ensure only signed images run on ECS/EKS. Which AWS services and controls would you combine to implement this?",
+"Q5) A Kubernetes workload on EKS needs private access to S3 and DynamoDB without going over the internet. Design the VPC + endpoint setup.",
+"Q6) Your API is deployed on EKS behind an ALB. Traffic spikes cause 5xx errors. Which AWS metrics/logs do you inspect and how do you tune scaling and reliability?",
+"Q7) You have a multi-account AWS setup (dev, staging, prod). Explain how you’d design cross-account CI/CD with CodePipeline and IAM roles.",
+"Q8) An S3 static website + CloudFront SPA needs feature rollout by environment (dev/stage/prod). How would you design buckets, distributions, and CI/CD steps?",
+"Q9) A Lambda + API Gateway backend is timing out under load. Explain how you’d diagnose and fix the issue using CloudWatch, X-Ray, and configuration changes.",
+"Q10) A critical RDS instance needs minimal downtime during version upgrade. Compare options (in-place upgrade, blue/green, read replica promotion) and how you’d implement them.",
+"Q11) Logging is scattered across EC2, ECS, Lambda, and ALB. Design a centralized logging + monitoring solution with CloudWatch, S3, and OpenSearch.",
+"Q12) A service in a private subnet needs outbound internet access for dependency downloads but must remain non-public. Design this using NAT gateway and route tables.",
+"Q13) You must expose an internal ECS service only to on-prem systems over a secure connection. Compare options: Site-to-Site VPN, Direct Connect, PrivateLink, and choose one.",
+"Q14) A multi-region web app must fail over automatically if Region A is down. Describe an architecture using Route 53, ALB, and data replication services.",
+"Q15) Builds sometimes fail because of inconsistent environment across developers and CI. Design a containerized build strategy using Docker, CodeBuild, and ECR.",
+"Q16) You need to restrict S3 bucket access to only CodeBuild/CodePipeline and an EKS workload. Describe the IAM roles, policies, and bucket policies needed.",
+"Q17) A DynamoDB table is experiencing hot partition issues. Explain how you’d identify the problem and redesign keys or access patterns.",
+"Q18) Your organization wants cost-optimized yet reliable compute for a batch processing workload. Compare using EC2 Spot, Fargate Spot, and Lambda, and propose a design.",
+"Q19) Secrets for DB and third-party APIs are currently hardcoded in environment variables. Re-architect this using Secrets Manager or Parameter Store and IAM.",
+"Q20) An application running on ECS needs canary deployments (10% traffic, then 50%, then 100%). Explain how you’d configure CodeDeploy and target groups.",
+"Q21) Your EKS cluster runs multiple teams’ namespaces. How would you design IAM, RBAC, and network policies using EKS, IAM roles for service accounts (IRSA), and VPC?",
+"Q22) A legacy app uses NFS for shared storage across EC2 instances. Propose a migration to EFS and show how you’d integrate it with ECS/EKS.",
+"Q23) A serverless data pipeline must ingest files from S3, validate them, and load into RDS/Redshift. Design this with S3 events, Lambda, Step Functions, and appropriate DB.",
+"Q24) A customer-facing API frequently gets abused by bots and scrapers. Describe how you’d protect it using CloudFront, WAF, Shield, and API Gateway throttling.",
+"Q25) Your company wants a full audit trail of all AWS API calls and to analyze them centrally. Design a solution using Organizations, CloudTrail, S3, and Athena.",
+
+
+// =============================================
+// DEVOPS SCENARIO-BASED QUESTIONS (D1–D10)
+// Copy-paste friendly (no answers, only prompts)
+// =============================================
+
+"D1) You join a team with manual deployments and no tests. Describe a step-by-step plan to introduce Git, branching strategy, automated tests, and CI/CD without breaking releases.",
+"D2) A monorepo holds dozens of services. CI runs are slow because everything builds on every commit. Explain how you’d optimize with caching, dependency graphs, and matrix builds.",
+"D3) Production outages are frequent and rollbacks are manual and error-prone. Propose a deployment strategy (blue/green, canary, feature flags) to reduce risk and MTTR.",
+"D4) Teams run different stacks (Node, Python, Java) with inconsistent Docker images. Design a standardized container strategy (base images, multi-stage builds, security scanning).",
+"D5) A Kubernetes cluster regularly suffers from resource contention and noisy neighbors. Explain how you’d use requests/limits, HPA, PodPriority, and node pools to stabilize it.",
+"D6) Logs, metrics, and traces live in separate tools; debugging incidents is slow. Design an observability stack and how you’d instrument services for metrics, logs, and traces.",
+"D7) An application requires a DB migration during deployment. Describe how you’d safely handle schema changes, backward compatibility, and rollback in CI/CD pipelines.",
+"D8) Secrets are stored in plain text YAML and git history. Propose a migration to secure secret storage (Vault/KMS/Sealed Secrets/Parameter Store) and update pipelines accordingly.",
+"D9) Your CI/CD system itself is a single point of failure. Explain how you’d harden it: backups, HA, self-hosted agents, infrastructure-as-code, and disaster recovery plan.",
+"D10) Management wants concrete DevOps KPIs. Describe which metrics (DORA, error budgets) you’d track, how you’d collect them from pipelines and runtime, and how they guide improvements."

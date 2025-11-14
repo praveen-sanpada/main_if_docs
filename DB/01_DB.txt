@@ -1,0 +1,63 @@
+// =============================================
+// 50 CORE TOPICS – MySQL + MongoDB (Copy-paste Ready)
+// =============================================
+
+// ---------- A. Concepts & Fundamentals ----------
+1) Relational vs NoSQL databases – core differences
+2) MySQL vs PostgreSQL vs MongoDB – when to use which
+3) Tables vs Collections vs Documents
+4) JSON vs BSON and why MongoDB uses BSON
+5) Primary keys, foreign keys, and constraints
+6) ObjectId structure and purpose in MongoDB
+7) Normalization vs Denormalization (RDBMS vs document DB)
+8) ACID properties in MySQL vs MongoDB
+9) CAP theorem and where MongoDB/MySQL sit
+10) Schema design philosophy: rigid (SQL) vs flexible (NoSQL)
+
+// ---------- B. MySQL – Schema & Queries ----------
+11) Data types in MySQL (INT, BIGINT, DECIMAL, VARCHAR, DATE/TIMESTAMP)
+12) Primary key vs Unique key vs Composite key
+13) CHAR vs VARCHAR – storage and performance
+14) JOIN types: INNER, LEFT, RIGHT and typical use cases
+15) WHERE vs HAVING and GROUP BY with aggregates
+16) Subqueries vs JOIN vs EXISTS
+17) Window functions (ROW_NUMBER, RANK, LAG, LEAD)
+18) CTEs (`WITH` and recursive CTEs) in MySQL 8+
+19) Indexes in MySQL: primary, secondary, composite, covering
+20) Reading and understanding `EXPLAIN` plans in MySQL
+
+// ---------- C. MySQL – Performance, Transactions, Logic ----------
+21) Sargable vs non-sargable predicates (functions on indexed columns)
+22) Isolation levels and phenomena (dirty / non-repeatable / phantom reads)
+23) Locks and deadlocks (InnoDB row locks, gap locks)
+24) Transactions, AUTOCOMMIT, COMMIT, ROLLBACK
+25) Stored procedures, stored functions, and triggers – pros/cons
+26) Views: security, abstraction, and performance impact
+27) MySQL replication basics (async, semisync, GTID)
+28) Backup and restore strategies (mysqldump, binlogs, PITR)
+29) Query optimization patterns (indexing, keyset pagination)
+30) High-availability setups for MySQL (replicas, failover, proxies)
+
+// ---------- D. MongoDB – CRUD, Indexing, Aggregation ----------
+31) CRUD operations: insertOne/Many, find, updateOne/Many, deleteOne/Many
+32) Update operators: $set, $unset, $inc, $push, $addToSet, $pull
+33) Projections and pagination (skip/limit vs bookmark)
+34) Index types: single, compound, unique, sparse, partial, TTL
+35) Text, hashed and wildcard indexes – when to use which
+36) Reading `explain()` in MongoDB (winningPlan, stages)
+37) Aggregation pipeline stages: $match, $group, $project, $sort, $limit
+38) $lookup for joins and $unwind for arrays
+39) $facet, $bucket, $bucketAuto and $setWindowFields (window functions)
+40) Performance tuning in aggregation (match early, limit, use indexes)
+
+// ---------- E. MongoDB – Schema, Scaling, Transactions ----------
+41) Embedded vs referenced documents – one-to-one, one-to-many, many-to-many
+42) JSON Schema validation and collection validators
+43) Modeling time-series data and using time-series collections
+44) Replica sets, automatic failover, read preferences
+45) Sharding concepts: shard key design, chunks, balancer
+46) Hashed vs ranged shard keys and hotspot avoidance
+47) Multi-document transactions – when and how to use them
+48) Write concern and read concern (durability vs latency)
+49) Change streams and real-time event processing
+50) Backup/restore approaches in MongoDB (mongodump/mongorestore, snapshots)

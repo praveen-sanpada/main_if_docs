@@ -1,0 +1,100 @@
+1)  What is the JS event loop and its main phases?
+2)  What are microtasks vs macrotasks in JS?
+3)  Compare setTimeout, setImmediate, and process.nextTick.
+4)  How does single-threaded JS handle concurrency?
+5)  What are the call stack, task queue, and job queue?
+6)  What is hoisting for var, let, and const?
+7)  What is the Temporal Dead Zone (TDZ)?
+8)  Compare var vs let vs const with examples.
+9)  What is a closure? Give real use cases.
+10) What is currying and why is it useful?
+11) What are call, apply, and bind?
+12) How is "this" determined in different contexts?
+13) Explain prototypal inheritance and the prototype chain.
+14) How does Object.create enable delegation?
+15) How can closures provide data privacy?
+16) What are event bubbling and capturing?
+17) What is event delegation and why use it?
+18) Difference: stopPropagation vs preventDefault?
+19) What is debouncing? Practical examples?
+20) What is throttling and how is it different?
+21) What is memoization?
+22) Sync vs async JS — differences?
+23) What are callbacks? What is callback hell?
+24) What is a Promise? Promise states?
+25) Difference between .then chaining and async/await.
+26) How do you handle errors in async/await?
+27) Explain Promise.all, Promise.race, Promise.allSettled, Promise.any.
+28) What are generators (function*)?
+29) Generators vs async functions?
+30) What is tail call optimization (TCO)?
+31) How is memory managed in JS (stack vs heap)?
+32) Common causes of memory leaks?
+33) How does garbage collection work?
+34) localStorage vs sessionStorage vs cookies?
+35) What is strict mode and what does it enforce?
+36) What are higher-order functions?
+37) What is a pure function?
+38) What are monads conceptually (at a high level)?
+39) Deep vs shallow cloning?
+40) == vs === differences?
+41) What is immutability and how can you achieve it in JS?
+42) What is the Virtual DOM?
+43) What is reconciliation? Why are keys important?
+44) Controlled vs uncontrolled components?
+45) What is state lifting?
+46) What is prop drilling?
+47) What is Context API and when to use it?
+48) Overview of class component lifecycle methods.
+49) React.Component vs React.PureComponent?
+50) What is a Higher-Order Component (HOC)?
+51) What are React Hooks and why were they added?
+52) How does useState work internally?
+53) How does useEffect work? What is the dependency array?
+54) useEffect vs useLayoutEffect?
+55) What are custom hooks and common use cases?
+56) What are useMemo and useCallback?
+57) How to avoid unnecessary re-renders in React?
+58) What is React.memo and when to use it?
+59) Render vs commit phases in React’s lifecycle?
+60) What is hydration (SSR → client)?
+61) CSR vs SSR?
+62) What are synthetic events in React?
+63) Why is the "key" prop important?
+64) What is Redux? What problem does it solve?
+65) Explain Redux data flow (unidirectional).
+66) Redux Thunk vs Redux Saga?
+67) When to choose Redux vs Context?
+68) Common React performance patterns?
+69) What is a React memory leak and how to fix it?
+70) What is Node.js? Differences vs browser JS?
+71) How does Node.js event loop work (libuv)?
+72) process.nextTick vs microtasks vs macrotasks?
+73) What are Buffers in Node?
+74) What are Streams? Types (readable/writable/duplex/transform)?
+75) What is backpressure?
+76) What is the Node.js thread pool?
+77) How does Node’s module resolution algorithm work?
+78) CommonJS vs ES Modules?
+79) What is EventEmitter? Typical use cases?
+80) Patterns to avoid callback hell?
+81) What is the cluster module and why use it?
+82) How to detect/fix memory leaks in Node?
+83) Tools to profile/debug Node apps?
+84) Sync vs async I/O trade-offs in Node?
+85) What is HTTP streaming / chunked responses?
+86) OOP in JS (classes + prototypes)?
+87) Common JS design patterns (Module, Observer, Strategy, etc.)?
+88) What is dependency injection? Why useful?
+89) What is unit testing? What does it focus on?
+90) Integration tests vs E2E tests?
+91) What is structural typing in TypeScript?
+92) any vs unknown vs never vs void?
+93) Interface vs type alias differences?
+94) What are generics? Give examples.
+95) Utility types (Partial, Pick, Record, Omit) — what they do.
+96) What are decorators (experimental in TS)?
+97) How does TS reduce errors in React applications?
+98) How to type React events (e.g., ChangeEvent, MouseEvent)?
+99) Typing useState, useReducer, and custom hooks?
+100) What does the TS toolchain include (tsc, ts-node, eslint, etc.)?

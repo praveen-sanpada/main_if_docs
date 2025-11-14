@@ -1,0 +1,136 @@
+// =========================
+// A. LIST QUESTIONS (L1–L20)
+// =========================
+
+"L1) Get the last element of a list without using negative indices.",
+"L2) Remove all occurrences of a value from a list (in-place and returning new list).",
+"L3) Rotate a list right by k: [1,2,3,4,5], k=2 → [4,5,1,2,3].",
+"L4) Implement chunk(lst, size) → [[...],[...]] without using libraries.",
+"L5) Return a new list with unique values preserving original order.",
+"L6) Implement your own map_list(fn, lst) like built-in map.",
+"L7) Implement your own filter_list(fn, lst) like built-in filter.",
+"L8) Implement list_find(fn, lst) returning first matching element or None.",
+"L9) Implement custom all_/any_ functions using loops only.",
+"L10) Remove all falsy values from a list (False, 0, '', None, [], {}).",
+"L11) Partition a list into two lists: evens and odds.",
+"L12) Find second largest and second smallest numbers in a list.",
+"L13) Merge two sorted lists into one sorted list without using sort().",
+"L14) Find intersection of two lists (common elements) using sets.",
+"L15) Find union of two lists (unique elements) using sets.",
+"L16) Check if a list is strictly increasing.",
+"L17) Flatten an arbitrarily nested list without recursion limit issues.",
+"L18) Group numbers by sign into dict: {'positive':[], 'negative':[], 'zero':[]}.",
+"L19) Given numbers and target, return all unique pairs that sum to target.",
+"L20) Given list and k, return k most frequent elements.",
+
+// =========================
+// B. STRING QUESTIONS (S1–S20)
+// =========================
+
+"S1) Reverse a string without using slicing [::-1].",
+"S2) Check if two strings are anagrams (ignore case and spaces).",
+"S3) Count vowels and consonants in a string.",
+"S4) Remove duplicate characters from a string keeping first occurrence.",
+"S5) Find index of first non-repeating character or -1 if none.",
+"S6) Check if a string is a palindrome (ignore non-alphanumeric, case).",
+"S7) Implement run-length encoding: 'aaabbc' → 'a3b2c1'.",
+"S8) Decode a run-length encoded string.",
+"S9) Implement your own strip() to trim spaces at both ends.",
+"S10) Capitalize first letter of each word in a sentence.",
+"S11) Build a frequency dict of characters in a string.",
+"S12) Find longest common prefix of a list of strings.",
+"S13) Return the longest word from a sentence string.",
+"S14) Replace spaces in a string with '%20' (URL encoding style).",
+"S15) Remove all non-alphanumeric characters from a string.",
+"S16) Generate all permutations of a short string.",
+"S17) Count non-overlapping occurrences of a substring within a string.",
+"S18) Check if parentheses/brackets in a string are balanced.",
+"S19) Reverse word order in a sentence (keep words intact).",
+"S20) Group a list of words into anagram clusters.",
+
+// =========================
+// C. NUMBER QUESTIONS (N1–N10)
+// =========================
+
+"N1) Check if a number is prime using an efficient method.",
+"N2) Generate first n Fibonacci numbers iteratively and as generator.",
+"N3) Compute factorial of n using recursion and iteration.",
+"N4) Reverse digits of an integer without converting to string.",
+"N5) Check if a number is a perfect square without math.sqrt.",
+"N6) Count number of digits in an integer without str().",
+"N7) Compute GCD of two numbers using Euclid's algorithm.",
+"N8) Compute LCM of two numbers using GCD.",
+"N9) For a list of numbers, compute mean, median, and mode.",
+"N10) Generate all primes up to n using Sieve of Eratosthenes.",
+
+// =========================
+// D. DICT QUESTIONS (D1–D10)
+// =========================
+
+"D1) Deep-clone a nested dict (with lists and dicts only).",
+"D2) Shallow-merge two dicts; then deep-merge nested dicts.",
+"D3) Flatten a nested dict into dotted keys: {'a':{'b':1}} → {'a.b':1}.",
+"D4) Unflatten dotted dict back to nested dict.",
+"D5) Invert a dict where values are unique (value → key).",
+"D6) Implement pick(d, keys) returning new dict with selected keys.",
+"D7) Implement omit(d, keys) returning new dict without those keys.",
+"D8) Deep-compare two nested dicts (and lists) for equality.",
+"D9) Group list of dicts by given key: group_by(users, 'country').",
+"D10) Build index dict from list of dicts keyed by 'id'.",
+
+// =========================
+// E. SET / COLLECTIONS QUESTIONS (SC1–SC10)
+// =========================
+
+"SC1) Use set to return unique values from a list while preserving order.",
+"SC2) Use set to find intersection of two lists.",
+"SC3) Use set to find difference of two lists.",
+"SC4) Check if two lists have the same unique elements (order ignored).",
+"SC5) Use collections.Counter to count frequencies in a list.",
+"SC6) Use Counter to find top k frequent elements.",
+"SC7) Use defaultdict(list) to group items by key.",
+"SC8) Implement simple LRU cache using OrderedDict.",
+"SC9) Remove duplicate dicts by 'id' key using a set of ids.",
+"SC10) Return all elements appearing more than once using Counter.",
+
+// =========================
+// F. MIXED / FILE / OOP / ASYNC (M1–M15)
+// =========================
+
+"M1) Implement a context manager using a class with __enter__/__exit__.",
+"M2) Implement a context manager using contextlib.contextmanager.",
+"M3) Write a function that logs execution time of any function (decorator).",
+"M4) Implement memoization decorator using dict.",
+"M5) Implement retry decorator with max retries and delay.",
+"M6) Implement a simple event bus (subscribe, unsubscribe, publish).",
+"M7) Read a large file line-by-line and count word frequency.",
+"M8) Write a script to find duplicate files by checksum in a directory.",
+"M9) Implement producer-consumer with queue and threading.",
+"M10) Use concurrent.futures to parallelize CPU-bound function.",
+"M11) Use asyncio to concurrently fetch many HTTP URLs (aiohttp).",
+"M12) Implement a small CLI tool using argparse.",
+"M13) Implement a tiny ORM-like layer around sqlite3 for one table.",
+"M14) Implement a rule engine that evaluates conditions on dict events.",
+"M15) Build a mini config loader merging defaults, env vars, and file.",
+
+// =========================
+// G. WEB (FLASK/FASTAPI/DJANGO) QUESTIONS (W1–W10)
+// =========================
+
+"W1) Build a minimal Flask API with GET /health and GET /items.",
+"W2) Build a FastAPI endpoint with Pydantic model for POST /items.",
+"W3) Implement JWT-based auth in FastAPI (login + protected route).",
+"W4) Add pagination (limit/offset) and filtering to a list endpoint.",
+"W5) Implement file upload endpoint returning saved filename.",
+"W6) Stream a large CSV file as HTTP response in chunks.",
+"W7) Add middleware in FastAPI for logging request/response time.",
+"W8) Connect to a relational DB using SQLAlchemy and define a model.",
+"W9) Implement background tasks (Celery/RQ) to send emails.",
+"W10) Write unit tests for a Flask/FastAPI route using test client.",
+
+// =========================
+// H. NUMPY / PANDAS / DATA QUESTIONS (DS1–DS10)
+// =========================
+
+"DS1) Create a NumPy array and show difference vs Python list in memory or speed.",
+"DS2) Use NumPy broadcasting to operate on arrays of different shapes.",

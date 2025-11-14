@@ -1,0 +1,139 @@
+// =========================
+// A. ARRAY QUESTIONS (1–20)
+// =========================
+
+"1)  Get the last element of an array without .at().",
+"2)  Remove all occurrences of a value from an array (in-place and not).",
+"3)  Rotate an array right by k (e.g., [1,2,3,4,5], k=2 -> [4,5,1,2,3]).",
+"4)  Implement array chunking: chunk([1,2,3,4,5], 2) -> [[1,2],[3,4],[5]].",
+"5)  From an array of numbers, return a new array of unique values.",
+"6)  Implement myMap(arr, fn) like Array.prototype.map.",
+"7)  Implement myFilter(arr, fn) like Array.prototype.filter.",
+"8)  Implement myFind(arr, fn) like Array.prototype.find.",
+"9)  Implement your own every() and some() for arrays.",
+"10) Remove all falsy values from an array (false, 0, '', null, undefined, NaN).",
+"11) Shift all elements left by one; move first element to end.",
+"12) Split an array into [evens, odds].",
+"13) Find second largest and second smallest numbers in an array.",
+"14) Merge two sorted arrays into one sorted array (no sort()).",
+"15) Return intersection of two arrays (common elements).",
+"16) Return union of two arrays (unique elements from both).",
+"17) Check if an array is strictly increasing.",
+"18) Flatten an arbitrarily nested array without .flat().",
+"19) Group numbers by sign: { positive: [], negative: [], zero: [] }.",
+"20) Given numbers and a target, return all unique pairs that sum to target.",
+
+// =========================
+// B. STRING QUESTIONS (21–40)
+// =========================
+
+"21) Reverse a string without using .reverse().",
+"22) Check if two strings are anagrams (ignore case/spaces).",
+"23) Count vowels and consonants in a string.",
+"24) Remove duplicate characters from a string (keep order).",
+"25) Find index of first non-repeating character or -1.",
+"26) Check if a string is a palindrome (ignore case/non-alphanumeric).",
+"27) Run-length encode a string (e.g., 'aaabbc' -> 'a3b2c1').",
+"28) Decode a run-length encoded string.",
+"29) Implement trim() to remove leading and trailing spaces.",
+"30) Capitalize first letter of each word in a sentence.",
+"31) Count character frequency and return an object map.",
+"32) Find longest common prefix of two strings.",
+"33) Return the longest word from a string.",
+"34) Replace spaces in a string with '%20'.",
+"35) Remove all non-alphanumeric characters from a string.",
+"36) Return all permutations of a short string.",
+"37) Count non-overlapping occurrences of a word in a string.",
+"38) Check if parentheses in a string are balanced.",
+"39) Reverse word order in a sentence (words intact).",
+"40) Group anagrams in an array of strings.",
+
+// =========================
+// C. NUMBER QUESTIONS (41–50)
+// =========================
+
+"41) Check if a number is prime (optimized).",
+"42) Generate first n Fibonacci numbers iteratively.",
+"43) Compute factorial using recursion and iteration.",
+"44) Reverse digits of a number (with and without string).",
+"45) Check if a number is a perfect square without Math.sqrt.",
+"46) Count digits of a number without string conversion.",
+"47) Find GCD of two numbers (Euclidean algorithm).",
+"48) Find LCM of two numbers.",
+"49) For an array, return average, median, and mode.",
+"50) Return all primes up to n (Sieve of Eratosthenes).",
+
+// =========================
+// D. OBJECT QUESTIONS (51–60)
+// =========================
+
+"51) Deep clone a plain object (no functions/symbols).",
+"52) Shallow merge two objects (like Object.assign).",
+"53) Deep merge two nested objects (obj2 overrides obj1).",
+"54) Flatten nested object to dotted paths ({a:{b:{c:1}} -> {'a.b.c':1}).",
+"55) Unflatten dotted paths back to nested object.",
+"56) Invert an object (values become keys, keys become values).",
+"57) Implement pick(obj, keys) to select properties.",
+"58) Implement omit(obj, keys) to drop properties.",
+"59) Deep-compare two objects (arrays + objects, no functions).",
+"60) Group array of objects by a given key (groupBy).",
+
+// =========================
+// E. SET / MAP QUESTIONS (61–70)
+// =========================
+
+"61) Use Set to return unique values from an array.",
+"62) Use Set to find intersection of two arrays.",
+"63) Use Set to find difference of two arrays.",
+"64) Check if two arrays have same unique elements (order ignored).",
+"65) Use Map to count frequency of array elements.",
+"66) Use Map to group anagrams from a list of words.",
+"67) Use Map to count word frequency in a text.",
+"68) Implement a simple LRU cache with Map.",
+"69) Remove duplicate objects by id using Map.",
+"70) Return all elements that appear more than once using Map/Set.",
+
+// =========================
+// F. MIXED / ASYNC / FUNCTIONAL JS (71–80)
+// =========================
+
+"71) Implement debounce(fn, delay) for input typing.",
+"72) Implement throttle(fn, delay) for scroll events.",
+"73) Implement closure-based counter: increment, decrement, getValue.",
+"74) Implement memoize(fn) to cache results by arguments.",
+"75) Implement compose(...fns) (right-to-left functions).",
+"76) Implement pipe(...fns) (left-to-right functions).",
+"77) Implement EventEmitter with on, off, emit.",
+"78) Implement a Promise.all(promises) polyfill.",
+"79) Implement delay(ms) returning a Promise that resolves after ms.",
+"80) Implement retry(fn, retries, delay) for async functions.",
+
+// =========================
+// G. REACT CODING QUESTIONS (81–90)
+// =========================
+
+"81) Build a counter component with increment, decrement, reset using useState.",
+"82) Build a controlled form with basic email validation.",
+"83) Build a component that fetches data with fetch(), with loading and error states.",
+"84) Repeat Q83 but use Axios instead of fetch.",
+"85) Create a custom hook useFetch(url) and use it in a component.",
+"86) Create a custom hook useDebounce(value, delay) for search input.",
+"87) Build a small app using Context API for theme or auth.",
+"88) Refactor a props-drilling tree to use Context instead.",
+"89) Build a Todo list that persists to localStorage via useEffect.",
+"90) Build a list component using React.memo, useCallback, useMemo to avoid extra renders.",
+
+// =========================
+// H. NODE.JS / EXPRESS / API QUESTIONS (91–100)
+// =========================
+
+"91) Create a basic Node http server that returns JSON on a route.",
+"92) Build an Express API with GET /items and POST /items (in-memory).",
+"93) Add Express middleware to log method, URL, and response time.",
+"94) Copy a large file using Node readable stream + pipeline.",
+"95) Build an Express file upload route with Multer that returns file info.",
+"96) Implement simple JWT auth in Express: login + protected route.",
+"97) Connect Node to MongoDB/MySQL and implement CRUD for one resource.",
+"98) Build a basic Socket.IO chat server + minimal client.",
+"99) Stream a large text/video file from Express with proper headers.",
+"100) Wrap fs.readFile in a Promise and consume it with async/await.",

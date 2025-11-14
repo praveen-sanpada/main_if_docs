@@ -1,0 +1,360 @@
+// ======================================================================
+// JAVASCRIPT QUICK REFERENCE – IMPORTANT METHODS + EXAMPLES (By Data Type)
+// Copy–paste into your editor and use as a handy cheatsheet.
+// ======================================================================
+
+"use strict";
+
+// ======================================================================
+// 0) QUICK UTILS
+// ======================================================================
+
+const log = console.log;
+
+// ======================================================================
+// 1) JSON
+// ======================================================================
+// JSON.stringify(value) -> string
+// JSON.parse(string)    -> JS value
+
+const jsonObj = { a: 1, b: 2 };
+const jsonStr = JSON.stringify(jsonObj);           // '{"a":1,"b":2}'
+const parsedObj = JSON.parse(jsonStr);             // { a: 1, b: 2 }
+
+log("JSON.stringify:", jsonStr);
+log("JSON.parse:", parsedObj);
+
+// ======================================================================
+// 2) DATE
+// ======================================================================
+// new Date()                   -> Date object (now)
+// Date.now()                   -> timestamp in ms
+// date.toISOString()           -> ISO string
+// date.getFullYear()           -> number (year)
+// date.getMonth()              -> 0–11
+// date.getDate()               -> 1–31
+// date.getHours(), getMinutes, getSeconds
+
+const now = new Date();
+const iso = now.toISOString();
+const ts = Date.now();
+const year = now.getFullYear();
+const month = now.getMonth();   // 0 = Jan
+const day = now.getDate();
+
+log("Date now:", now);
+log("ISO:", iso);
+log("Timestamp:", ts);
+log("Year/Month/Day:", year, month, day);
+
+// custom date
+const specificDate = new Date("2025-11-14T10:30:00Z");
+log("Specific date:", specificDate.toISOString());
+
+// ======================================================================
+// 3) PROMISES
+// ======================================================================
+// Promise.resolve(value)
+// Promise.reject(error)
+// Promise.all([p1, p2, ...])
+// Promise.race([p1, p2, ...])
+// Promise.allSettled([p1, p2, ...])
+// Promise.any([p1, p2, ...])    // first fulfilled
+
+const p1 = Promise.resolve(10);
+const p2 = new Promise((resolve) =>
+  setTimeout(() => resolve(20), 100)
+);
+
+// Example: Promise.all
+Promise.all([p1, p2]).then((values) => {
+  // values -> [10, 20]
+  log("Promise.all:", values);
+});
+
+// Example: Promise.race
+Promise.race([p1, p2]).then((value) => {
+  // value -> 10 (p1 is faster)
+  log("Promise.race:", value);
+});
+
+// Example: async/await
+async function fetchDataExample() {
+  const v1 = await p1;
+  const v2 = await p2;
+  return v1 + v2;
+}
+
+fetchDataExample().then((total) =>
+  log("async/await result:", total) // 30
+);
+
+// ======================================================================
+// 4) ARRAY – IMPORTANT METHODS
+// ======================================================================
+// Common methods:
+// push, pop, shift, unshift, concat, slice, splice,
+// map, filter, reduce, find, findIndex,
+// some, every, includes, indexOf,
+// flat, flatMap, sort, reverse, join, forEach
+
+const nums = [1, 2, 3, 4, 5];
+
+// ----- Add / Remove (Mutating) -----
+nums.push(6);                    // [1,2,3,4,5,6]
+nums.pop();                      // [1,2,3,4,5]
+nums.unshift(0);                 // [0,1,2,3,4,5]
+nums.shift();                    // [1,2,3,4,5]
+
+// ----- Non-mutating copies -----
+const slicedNums = nums.slice(1, 4);   // [2,3,4]
+const mergedNums = nums.concat([6, 7]); // [1,2,3,4,5,6,7]
+
+// ----- Splice (Mutating portion) -----
+const spliceExample = [...nums];       // copy
+spliceExample.splice(2, 2, 99);        // remove 2 items at index 2, insert 99
+// e.g. [1,2,3,4,5] -> [1,2,99,5]
+
+// ----- Transformations -----
+const doubledNums = nums.map((n) => n * 2);          // [2,4,6,8,10]
+const evenNums = nums.filter((n) => n % 2 === 0);    // [2,4]
+const sumNums = nums.reduce((acc, n) => acc + n, 0); // 15
+
+// ----- Searching / Checking -----
+const firstBig = nums.find((n) => n > 3);            // 4
+const firstBigIndex = nums.findIndex((n) => n > 3);  // 3
+const hasEven = nums.some((n) => n % 2 === 0);       // true
+const allPositive = nums.every((n) => n > 0);        // true
+const hasThree = nums.includes(3);                   // true
+const indexOfThree = nums.indexOf(3);                // 2
+
+// ----- Flattening -----
+const nested = [1, [2, [3, 4]], 5];
+const flat1 = nested.flat(1);                        // [1,2,[3,4],5]
+const flat2 = nested.flat(2);                        // [1,2,3,4,5]
+const flatMapped = [1, 2, 3].flatMap((n) => [n, n * 10]);
+// => [1,10,2,20,3,30]
+
+// ----- Sorting / Reversing -----
+const unsorted = [3, 10, 2, 5];
+unsorted.sort((a, b) => a - b);                      // [2,3,5,10]
+unsorted.reverse();                                  // [10,5,3,2]
+
+// ----- Joining -----
+const fruits = ["apple", "banana", "mango"];
+const fruitCsv = fruits.join(", ");                  // "apple, banana, mango"
+
+// ======================================================================
+// 5) STRING – IMPORTANT METHODS
+// ======================================================================
+// Common methods:
+// toUpperCase, toLowerCase, trim, trimStart, trimEnd,
+// includes, startsWith, endsWith, indexOf, lastIndexOf,
+// slice, substring, split, replace, replaceAll,
+// padStart, padEnd, repeat, localeCompare, match
+
+const greeting = "  Hello World  ";
+
+const upperGreet = greeting.toUpperCase();           // "  HELLO WORLD  "
+const lowerGreet = greeting.toLowerCase();           // "  hello world  "
+const trimmedGreet = greeting.trim();                // "Hello World"
+const trimmedStart = greeting.trimStart();           // "Hello World  "
+const trimmedEnd = greeting.trimEnd();               // "  Hello World"
+
+// ----- Search -----
+trimmedGreet.includes("World");                      // true
+trimmedGreet.startsWith("Hel");                      // true
+trimmedGreet.endsWith("World");                      // true
+trimmedGreet.indexOf("o");                           // 4
+trimmedGreet.lastIndexOf("o");                       // 7
+
+// ----- Substrings -----
+const slicedStr = trimmedGreet.slice(0, 5);          // "Hello"
+const subStr = trimmedGreet.substring(6);            // "World"
+
+// ----- split + join -----
+const csvWords = "ate,eat,tea,banana,potato";
+const wordsArr = csvWords.split(",");                // ["ate","eat","tea","banana","potato"]
+const rejoinedWords = wordsArr.join(" | ");          // "ate | eat | tea | banana | potato"
+
+// ----- String comparison -----
+"apple" === "apple";                                 // true
+"apple" === "Apple";                                 // false
+"apple".toLowerCase() === "Apple".toLowerCase();     // true
+
+// localeCompare (sorting)
+"apple".localeCompare("banana");                     // -1 (apple < banana)
+
+// ----- Pattern + replace -----
+"hello world".replace("world", "JS");                // "hello JS"
+"aaa-bbb-aaa".replaceAll("aaa", "XXX");              // "XXX-bbb-XXX"
+"abc123".match(/\d+/);                               // ["123"]
+
+// ----- pad + repeat -----
+"5".padStart(3, "0");                                // "005"
+"hi".repeat(3);                                      // "hihihi"
+
+// ======================================================================
+// 6) NUMBER / MATH – IMPORTANT METHODS
+// ======================================================================
+// Number(), parseInt(), parseFloat(), toFixed()
+// Math.abs, Math.round, Math.floor, Math.ceil,
+// Math.max, Math.min, Math.random, Math.pow, Math.sqrt, Math.trunc
+
+const aNum = 10;
+const bNum = 20;
+
+// comparisons
+aNum > bNum;                                         // false
+aNum < bNum;                                         // true
+aNum === bNum;                                       // false
+aNum !== bNum;                                       // true
+
+// string to number
+Number("15") > Number("8");                          // true
+
+// parsing
+Number("42");                                        // 42
+parseInt("42px", 10);                                // 42
+parseFloat("3.14abc");                               // 3.14
+(123.456).toFixed(2);                                // "123.46"
+
+// Math
+Math.abs(-5);                                        // 5
+Math.round(1.6);                                     // 2
+Math.floor(1.9);                                     // 1
+Math.ceil(1.1);                                      // 2
+Math.max(1, 9, 3);                                   // 9
+Math.min(1, 9, 3);                                   // 1
+Math.random();                                       // 0 <= x < 1
+Math.pow(2, 3);                                      // 8
+Math.sqrt(16);                                       // 4
+Math.trunc(3.99);                                    // 3
+
+// ======================================================================
+// 7) OBJECT – IMPORTANT METHODS
+// ======================================================================
+// Object.keys, Object.values, Object.entries,
+// Object.fromEntries, Object.assign,
+// Object.freeze, Object.seal, Object.create,
+// Object.hasOwn, Object.getPrototypeOf
+
+const user = { id: 1, name: "Buddy", age: 30 };
+
+const objKeys = Object.keys(user);                   // ["id","name","age"]
+const objValues = Object.values(user);               // [1,"Buddy",30]
+const objEntries = Object.entries(user);             // [["id",1],["name","Buddy"],["age",30]]
+const rebuiltObj = Object.fromEntries(objEntries);   // { id: 1, name: "Buddy", age: 30 }
+
+const withCountry = Object.assign({}, user, { country: "IN" });
+// { id:1, name:"Buddy", age:30, country:"IN" }
+
+Object.hasOwn(user, "name");                         // true
+
+const frozenObj = Object.freeze({ x: 1 });
+// frozenObj.x = 2; // (in strict mode) error or ignored
+
+const sealedObj = Object.seal({ y: 1 });
+// cannot add/remove properties, can modify existing
+
+const proto = Object.getPrototypeOf(user);           // usually Object.prototype
+
+// create object with prototype
+const parent = { role: "admin" };
+const child = Object.create(parent);
+child.name = "Child";
+log("child.role from prototype:", child.role);       // "admin"
+
+// ======================================================================
+// 8) SET – IMPORTANT METHODS
+// ======================================================================
+// add, has, delete, clear, size, forEach
+
+const ids = new Set([1, 2, 2, 3]);                   // Set {1,2,3}
+ids.add(4);                                          // {1,2,3,4}
+ids.has(2);                                          // true
+ids.delete(3);                                       // {1,2,4}
+ids.size;                                            // 3
+ids.forEach((v) => log("Set id:", v));               // logs 1,2,4
+ids.clear();                                         // Set {}
+
+// Example: unique array
+const dupes = [1, 1, 2, 3, 3, 3, 4];
+const unique = [...new Set(dupes)];                  // [1,2,3,4]
+
+// ======================================================================
+// 9) MAP – IMPORTANT METHODS
+// ======================================================================
+// set, get, has, delete, clear, size, forEach, keys, values, entries
+
+const scores = new Map();
+scores.set("Alice", 90);
+scores.set("Bob", 80);
+
+scores.get("Alice");                                  // 90
+scores.has("Bob");                                    // true
+scores.size;                                          // 2
+
+scores.forEach((value, key) => log("Score:", key, value));
+// "Score: Alice 90"
+// "Score: Bob 80"
+
+scores.delete("Bob");                                 // remove Bob
+scores.clear();                                       // empty map
+
+// Map from array of pairs
+const entriesArr = [
+  ["IN", "India"],
+  ["US", "United States"],
+];
+const countryMap = new Map(entriesArr);
+log("countryMap.get('IN'):", countryMap.get("IN"));   // "India"
+
+// ======================================================================
+// 10) ARRAY + OBJECT COMBO EXAMPLES
+// ======================================================================
+
+const items = [{ id: 1 }, { id: 2 }, { id: 1 }];
+
+const onlyIds = items.map((o) => o.id);               // [1,2,1]
+const filtered = items.filter((o) => o.id > 1);       // [{id:2}]
+
+// Count occurrences by id
+const countsById = items.reduce((acc, o) => {
+  acc[o.id] = (acc[o.id] || 0) + 1;
+  return acc;
+}, {});
+// { "1": 2, "2": 1 }
+
+// Transform object values
+const baseObj = { a: 1, b: 2 };
+const transformedValues = Object.fromEntries(
+  Object.entries(baseObj).map(([k, v]) => [k, v * 10])
+);
+// { a: 10, b: 20 }
+
+// ======================================================================
+// 11) SMALL COMBINED EXAMPLES (Array + String + Number)
+// ======================================================================
+
+// CSV string -> array -> sort -> join
+const rawNums = "10,5,20,3,8";
+const numArr = rawNums.split(",").map((n) => Number(n));
+const sortedAsc = numArr.sort((x, y) => x - y);       // [3,5,8,10,20]
+const resultStr = sortedAsc.join(" - ");              // "3 - 5 - 8 - 10 - 20"
+
+// Case-insensitive search in list of words
+const wordList = ["ate", "Eat", "TEA", "banana", "potato"];
+const target = "tea";
+const foundWord = wordList.find(
+  (w) => w.toLowerCase() === target.toLowerCase()
+);                                                    // "Eat" or "TEA"
+
+// Compare two numeric strings
+function biggerNumericString(aStr, bStr) {
+  const aN = Number(aStr);
+  const bN = Number(bStr);
+  return aN > bN ? aStr : bStr;
+}
+
+log("biggerNumericString('15','8'):", biggerNumericString("15", "8")); // "15"

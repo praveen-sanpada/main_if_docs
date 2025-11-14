@@ -1,0 +1,100 @@
+1. What is Python and where is it commonly used?
+2. Explain how Python code is executed (source → bytecode → CPython VM).
+3. What is the Global Interpreter Lock (GIL) and its impact?
+4. Difference between CPython, PyPy, Jython, and IronPython?
+5. Difference between interactive mode (REPL) and script execution?
+6. How does Python handle variable assignment (names → objects)?
+7. What is the LEGB rule (Local, Enclosing, Global, Built-in)?
+8. Difference between local, global, and nonlocal variables?
+9. How does the global keyword work and when to use it?
+10. What is a namespace in Python and where are they used?
+11. List core built-in types (int, float, bool, str, list, tuple, set, dict, None, bytes).
+12. Difference between mutable and immutable types with examples.
+13. How does Python implement integers (arbitrary precision)?
+14. How does Python represent strings (Unicode, encoding)?
+15. What is the difference between str and bytes in Python 3?
+16. Difference between list and tuple; when to use each?
+17. What is a set and what operations are efficient on sets?
+18. What is frozenset and when is it useful?
+19. How do dictionaries work internally (hash table basics)?
+20. What are dict views (keys(), values(), items())?
+21. Difference between str(), repr(), and their typical uses?
+22. Common string operations: split, join, strip, replace.
+23. How to do case-insensitive comparisons in Python?
+24. How to format strings (%, str.format, f-strings)?
+25. What is Unicode normalization and when might you need it?
+26. How do you define a function in Python and add docstrings?
+27. Difference between positional, keyword, and default arguments?
+28. What are *args and **kwargs and when to use them?
+29. What is the "mutable default argument" pitfall?
+30. What is a first-class function in Python?
+31. What is a closure in Python and how is it created?
+32. What is a lambda function and when is it appropriate?
+33. How do you write a decorator in Python (function + @syntax)?
+34. Why use functools.wraps in decorators?
+35. Difference between a decorator and a higher-order function?
+36. Difference between iterable and iterator in Python?
+37. How does the iteration protocol work (__iter__ and __next__)?
+38. What is a generator function and how is yield used?
+39. Difference between return and yield in a function?
+40. What is a generator expression and when is it useful?
+41. What are list, set, and dict comprehensions?
+42. When is a comprehension preferable to map/filter?
+43. How do you flatten a nested list using comprehension?
+44. What are some useful itertools functions (chain, groupby, permutations)?
+45. Difference between generator expression and list comprehension in memory usage?
+46. How do you define a class in Python and create objects?
+47. Difference between instance, class, and static methods?
+48. How does inheritance work in Python? What is MRO?
+49. What is super() and how does it work in multiple inheritance?
+50. What is @property and why use it?
+51. What are dunder (magic) methods like __str__, __repr__, __len__?
+52. How do you make objects iterable (__iter__, __next__)?
+53. How do you define equality and ordering (__eq__, __lt__ etc.)?
+54. What are __new__ and __init__ and how do they differ?
+55. What are __slots__ and when might you use them?
+56. How do you create and import a module in Python?
+57. What is __name__ == "__main__" and why is it used?
+58. How do you structure a package and what is __init__.py for?
+59. Difference between absolute and relative imports?
+60. What is sys.path and how does Python find modules?
+61. How do you handle exceptions with try/except/else/finally?
+62. How do you define custom exception classes?
+63. Difference between raising and re-raising an exception?
+64. How do you log exceptions using the logging module?
+65. When should you use assert vs raising exceptions?
+66. How do you read from and write to files in Python?
+67. What is the with statement and how does it work?
+68. How do you create a custom context manager (class or contextlib)?
+69. How to handle large files efficiently in Python?
+70. What is the difference between text and binary file modes?
+71. What is a virtual environment and why use it?
+72. How do you create and activate a venv in Python?
+73. How does pip install packages and from where?
+74. What is pyproject.toml and how is it used?
+75. How do you create a distributable package (wheel, sdist)?
+76. How do you use the logging module effectively (levels, handlers)?
+77. How do you debug Python code (pdb, breakpoint())?
+78. Difference between unittest and pytest?
+79. What are fixtures and parametrization in pytest?
+80. How do you measure test coverage in Python?
+81. Difference between threading and multiprocessing in Python?
+82. When is multithreading useful despite the GIL?
+83. What is a ProcessPoolExecutor vs ThreadPoolExecutor?
+84. How do you communicate between processes in multiprocessing?
+85. Common issues with concurrency (race conditions, deadlocks)?
+86. What is asyncio and what problems does it solve?
+87. Difference between threads and async/await?
+88. What is an event loop in asyncio?
+89. How do you define and run async functions and tasks?
+90. How to handle async I/O (aiohttp etc.) in Python?
+91. How do NumPy arrays differ from Python lists?
+92. What is vectorization and why is it faster?
+93. Key features of pandas Series and DataFrame?
+94. How do you handle missing data in pandas?
+95. What is broadcasting in NumPy?
+96. What is PEP 8 and why does it matter?
+97. How does the typing module help with static analysis?
+98. What are some common performance pitfalls in Python?
+99. How do you profile Python code (cProfile, line_profiler)?
+100. When would you consider C extensions, Cython, or Numba?
